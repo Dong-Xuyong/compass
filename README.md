@@ -31,4 +31,5 @@ The page reads `purpose.md` and `journal.json` from the private repo `Dong-Xuyon
 node tests/purpose.test.mjs
 node tests/journal.test.mjs
 node tests/model.test.mjs
+node tests/topbar.test.mjs
 ```
