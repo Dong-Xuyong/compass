@@ -100,28 +100,6 @@ body {
   min-width: 0;
 }
 
-.hub-back {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 44px;
-  padding: 0 12px;
-  margin-left: -6px;
-  border-radius: var(--btn-radius);
-  color: var(--muted-fg-hex);
-  text-decoration: none;
-  font-size: 0.9rem;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.hub-back:hover,
-.hub-back:focus-visible {
-  color: var(--fg-hex);
-  background: hsl(var(--secondary));
-  outline: none;
-}
-
 .topbar-title {
   margin: 0;
   font-size: 1.125rem;
@@ -129,6 +107,35 @@ body {
   letter-spacing: -0.02em;
   color: var(--fg-hex);
   white-space: nowrap;
+}
+
+.topbar-title a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 4px;
+  margin-left: -4px;
+  border-radius: 8px;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-decoration: none;
+  transition: opacity 150ms ease, background-color 150ms ease;
+}
+
+.topbar-title a:hover,
+.topbar-title a:focus-visible {
+  opacity: 0.78;
+  background: hsl(var(--secondary));
+  outline: none;
+}
+
+.topbar-title a:focus-visible {
+  box-shadow: 0 0 0 3px hsl(var(--ring) / 0.35);
+}
+
+.topbar-title a:active {
+  opacity: 0.62;
 }
 
 .topbar-right {
@@ -1297,7 +1304,8 @@ dialog::backdrop {
 @media (prefers-reduced-motion: reduce) {
   .bar > i,
   .breath,
-  .ui-btn {
+  .ui-btn,
+  .topbar-title a {
     transition: none;
     animation: none;
   }
